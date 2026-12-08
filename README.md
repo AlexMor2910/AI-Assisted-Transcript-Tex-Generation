@@ -1,0 +1,1 @@
+A configurable Python ETL pipeline for extracting YouTube metadata and timestamped transcripts, transforming them into structured datasets, and supporting AI-assisted generation of technical knowledge documents.
