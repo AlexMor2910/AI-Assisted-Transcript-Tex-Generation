@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent
 
 FIELDS = ['channel_handle', 'channel_name', 'title', 'id', 'url', 'upload_date', 'upload_datetime', 'duration_seconds', 'duration', 'chapters', 'transcript', 'transcript_language', 'transcript_status', 'transcript_error']
 
-CHANNELS = ["ROBOTITUS"]
+CHANNELS = []
 
 
 def normalize_channel(value):
